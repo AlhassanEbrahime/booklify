@@ -1,3 +1,5 @@
+# Booklify
+
 ## Booking payment integration
 
 # ERD
