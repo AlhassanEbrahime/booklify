@@ -31,13 +31,14 @@ erDiagram
 
 	Booking {
 		uuid booking_id PK ""  
+		uuid transaction_id PK "UUID v7"  
+
 	}
 
 	Transaction {
 		uuid transaction_id PK "UUID v7"  
 		number transaction_provider_code  ""  
 		number transaction_number  ""  
-		uuid booking_id FK ""  
 		uuid transaction_status_id FK ""  
 		double transaction_amount  ""  
 		datetime transacion_date  ""  
@@ -51,7 +52,7 @@ erDiagram
 
 	Customer||..o{Preferred_Payment_Setting:"has"
 	Payment_Integration_Configuration||..o{Preferred_Payment_Setting:"configures"
-	Booking||..o{Transaction:"has"
+	Transaction||..o{Booking:"has"
 	Transaction_Status||..o{Transaction:"classifies"
 ```
 
