@@ -30,8 +30,8 @@ erDiagram
 	}
 
 	Booking {
-		uuid booking_id PK ""  
-		uuid transaction_id PK "UUID v7"  
+		uuid booking_id PK "UUID v7"  
+		uuid transaction_id FK "UUID v7"  
 
 	}
 
